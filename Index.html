@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh - Short-Form Video Editor Portfolio</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #ff4757;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #ff6b81;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff4757;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: #fff;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ff4757;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #1e1e1e 0%, #121212 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #aaa;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn {
+            background-color: #ff4757;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #ff6b81;
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .video-card {
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .video-thumbnail {
+            width: 100%;
+            height: 400px;
+            background-color: #333; /* Placeholder for vertical short video */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+
+        .video-info {
+            padding: 15px;
+        }
+
+        .video-info h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: #1e1e1e;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact p {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0a0a0a;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Vansh.</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>High-Impact Short-Form Video Editing</h1>
+        <p>I'm Vansh. I help creators and brands maximize retention and engagement on TikTok, Instagram Reels, and YouTube Shorts.</p>
+        <a href="#work"><button class="btn">View My Work</button></a>
+    </section>
+
+    <section id="work" class="portfolio">
+        <h2>Recent Projects</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <span>Reel Placeholder 1</span>
+                </div>
+                <div class="video-info">
+                    <h3>Viral Retention Edit</h3>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <span>Reel Placeholder 2</span>
+                </div>
+                <div class="video-info">
+                    <h3>Podcast Highlight</h3>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <span>Reel Placeholder 3</span>
+                </div>
+                <div class="video-info">
+                    <h3>Educational Short</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Ready to go viral?</h2>
+        <p>Let's elevate your content game. Reach out to discuss rates and availability.</p>
+        <a href="mailto:contact@example.com"><button class="btn">Get In Touch</button></a>
+    </section>
+
+    <footer>
+        &copy; 2026 Vansh Portfolio. All rights reserved.
+    </footer>
+
+</body>
+</html>
